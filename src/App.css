@@ -1,0 +1,58 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+}
+body{
+  margin: 0 auto;
+  max-width: 100vw;
+  max-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container-fluid
+{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  position: relative;
+  padding: 0;
+  max-width: 1400px;
+}
+.kepesdivecske{
+  flex: 1 0 auto;
+  overflow: hidden;
+  position: relative;
+  width: 80%;
+
+}
+.kepesdivecske img{
+  object-fit: cover;
+  
+  position: center center;
+  width: 1100px;
+  height: auto;
+  max-width: 100%;
+  max-height: 500px;
+  box-shadow: 0 0 15px 2px black;
+  border-radius: 15px;
+  margin: 20px;
+  
+}
+.mozgatom{
+  top: 55%;
+
+  width: 100%;
+}
+
+@media  screen and (max-width:900px) {
+
+  .mozgatom{
+    top: 62%;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+  }
+}
